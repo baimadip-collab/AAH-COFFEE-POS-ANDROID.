@@ -1,0 +1,20 @@
+PETUNJUK MEMBUAT APK AAH COFFEE POS HANYA DENGAN HP ANDROID
+
+Cara ini memakai GitHub Actions (build di cloud), jadi tidak perlu memasang Android Studio di HP.
+
+1. Buat/masuk akun GitHub di https://github.com melalui Chrome HP.
+2. Buat repository baru bernama AAH-COFFEE-POS-ANDROID. Pilih Private agar source project tidak terlihat umum. Jangan centang README/license/gitignore saat membuat repo.
+3. Ekstrak ZIP ini di HP menggunakan Files/ZArchiver.
+4. Buka repository GitHub di Chrome. Pilih Add file > Upload files.
+5. Unggah ISI folder AAH_COFFEE_ANDROID (bukan folder luarnya), termasuk folder .github. Jika folder .github tidak terlihat di pemilih file, aktifkan tampilkan file tersembunyi atau gunakan aplikasi pengelola file yang dapat memilih folder tersebut. Pastikan file .github/workflows/build-apk.yml ikut terunggah.
+6. Commit changes ke branch main.
+7. Buka tab Actions pada repository. Pilih workflow "Build AAH COFFEE POS APK" lalu tekan Run workflow jika belum berjalan otomatis.
+8. Tunggu sampai status workflow hijau/Success.
+9. Buka hasil run tersebut, gulir ke bagian Artifacts, unduh AAH-COFFEE-POS-APK.zip.
+10. Ekstrak file ZIP hasil unduhan. Di dalamnya ada app-debug.apk. Ketuk APK untuk memasang. Jika Android meminta izin, izinkan Chrome/Files memasang aplikasi tidak dikenal.
+
+CATATAN:
+- Proses build memerlukan internet.
+- File yang dihasilkan adalah APK debug untuk uji coba, bukan rilis Play Store.
+- APK ini dibuat dari project sumber yang disediakan; lakukan pengujian transaksi sebelum digunakan untuk penjualan sungguhan.
+- Jangan pernah membagikan password akun GitHub atau kode verifikasi kepada siapa pun.
